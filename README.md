@@ -20,7 +20,6 @@
 - [ShedLock이 있다는 건 "배치가 어느 노드에서 돌지 모른다"는 뜻 — 방화벽은 전 노드에서 열어야 한다](ops/2026-11-23-shedlock-multinode-firewall_1.md)
 - [같은 키로 OpenSSH는 되는데 JSch만 Auth fail — ed25519와 Java 11](ops/2026-11-11-jsch-ed25519-java11-auth-fail_1.md)
 - [레거시 정적 데이터를 DB로 옮길 때 챙긴 네 가지](ops/2026-11-11-legacy-static-data-migration_1.md)
-- [운영팀에 넘기는 반영 절차는 "순서를 지켜주세요"가 아니라 순서를 강제해야 한다](ops/2026-11-11-release-procedure-fail-fast_1.md)
 - [IP 기반 복호화 키 조회의 비결정성 버그 발견](ops/2026-11-05-ip-based-key-lookup-nondeterminism_1.md)
 - [Lettuce setEagerInitialization(true)를 검토 후 적용하지 않은 이유](ops/2026-11-05-lettuce-eager-initialization_1.md)
 - [Lettuce ReadFrom: MASTER_PREFERRED → MASTER로 바꾼 이유](ops/2026-11-05-lettuce-readfrom-master_1.md)
