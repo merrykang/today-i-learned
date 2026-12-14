@@ -10,6 +10,7 @@
 
 ## dev
 
+- [변경 감지(Dirty Checking) — save() 없이 UPDATE가 나가는 이유](dev/2026-12-14-jpa-dirty-checking-persistence-context_1.md)
 - [정산 건수 불일치는 쿼리 버그가 아니었다 — 두 시스템은 같은 "건수"를 다르게 센다](dev/2026-12-10-settlement-count-standard-mismatch_1.md)
 - [첨부파일을 글보다 먼저 업로드하는 UX의 테이블 설계 — FK NULL 스테이징 + 고아 정리 배치](dev/2026-12-10-board-file-orphan-cleanup-design_1.md)
 - ["락"이라 불리는 두 가지 — 동시성 락(ShedLock)과 증분 집계 북마크는 다른 물건이다](dev/2026-11-30-incremental-aggregation-bookmark-vs-lock_1.md)
