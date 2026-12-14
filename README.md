@@ -35,6 +35,7 @@
 
 ## security
 
+- [세션 로그인 흐름 — 브라우저·서버 왕복과 Spring Security 내부 호출](dev/2026-12-14-spring-security-session-login-flow_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ① — 서버의 encapsulation과 KDF](security/2026-12-10-ml-kem-768-shake256-aes-gcm-server-encryption_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ② — SDK의 decapsulation, 태그 검증, zeroize](security/2026-12-10-ml-kem-768-shake256-aes-gcm-sdk-decryption_1.md)
 - [서버 간 API 인증 — RSASSA-PSS 서명 + 시간 윈도우로 재전송 방지](security/2026-12-10-rsassa-pss-time-window-replay-prevention_1.md)
