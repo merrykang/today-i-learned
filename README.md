@@ -7,7 +7,7 @@
 - `dev/` — 실제 소스 코드 수정할 때 반영한 내용, 개발을 위한 설계, 기능 구현에 필요한 정의와 기획
 - `ops/` — 서버 접속해서 사용한 명령어, 로그 보고 해결한 것, 인프라 관점으로 접근한 내용
 - `security/` — 암호화·키·인증 등 보안 주제
-- `msa/` — MSA 캡스톤(커머스) 프로젝트를 진행하며 정리한 내용
+- `msa/` — MSA 캡스톤(커머스) 프로젝트를 진행하며 정리한 내용. 안에서 다시 `dev/`, `ops/`, `security/`로 구분
 
 ## dev
 
@@ -49,7 +49,12 @@
 
 ## msa
 
-- [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](msa/2026-12-28-product-table-design.md)
-- [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](msa/2026-12-28-user-table-design.md)
-- [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](msa/2026-12-28-business-exception-vs-runtime-exception_1.md)
-- [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](msa/2026-12-28-spring-security-jwt-stateless-config_1.md)
+### dev
+
+- [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](msa/dev/2026-12-28-product-table-design.md)
+- [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](msa/dev/2026-12-28-user-table-design.md)
+- [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](msa/dev/2026-12-28-business-exception-vs-runtime-exception_1.md)
+
+### security
+
+- [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](msa/security/2026-12-28-spring-security-jwt-stateless-config_1.md)
