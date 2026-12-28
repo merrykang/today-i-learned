@@ -10,6 +10,12 @@
 
 ## dev
 
+- [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](dev/2026-12-28-product-table-design.md)
+- [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](dev/2026-12-28-user-table-design.md)
+- [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](dev/2026-12-28-business-exception-vs-runtime-exception_1.md)
+- [B-Tree Index — INSERT·SELECT 동작 흐름](dev/2026-12-21-index-insert-select-flow_1.md)
+- [Database Index — 개념과 B-Tree 동작 원리](dev/2026-12-21-index-concept-btree_1.md)
+- [Index가 성능에 미치는 영향 — 장단점과 성능 비교](dev/2026-12-21-index-performance-impact_1.md)
 - [변경 감지(Dirty Checking) — save() 없이 UPDATE가 나가는 이유](dev/2026-12-14-jpa-dirty-checking-persistence-context_1.md)
 - [정산 건수 불일치는 쿼리 버그가 아니었다 — 두 시스템은 같은 "건수"를 다르게 센다](dev/2026-12-10-settlement-count-standard-mismatch_1.md)
 - [첨부파일을 글보다 먼저 업로드하는 UX의 테이블 설계 — FK NULL 스테이징 + 고아 정리 배치](dev/2026-12-10-board-file-orphan-cleanup-design_1.md)
@@ -35,6 +41,7 @@
 
 ## security
 
+- [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](security/2026-12-28-spring-security-jwt-stateless-config_1.md)
 - [세션 로그인 흐름 — 브라우저·서버 왕복과 Spring Security 내부 호출](dev/2026-12-14-spring-security-session-login-flow_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ① — 서버의 encapsulation과 KDF](security/2026-12-10-ml-kem-768-shake256-aes-gcm-server-encryption_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ② — SDK의 decapsulation, 태그 검증, zeroize](security/2026-12-10-ml-kem-768-shake256-aes-gcm-sdk-decryption_1.md)
