@@ -7,12 +7,10 @@
 - `dev/` — 실제 소스 코드 수정할 때 반영한 내용, 개발을 위한 설계, 기능 구현에 필요한 정의와 기획
 - `ops/` — 서버 접속해서 사용한 명령어, 로그 보고 해결한 것, 인프라 관점으로 접근한 내용
 - `security/` — 암호화·키·인증 등 보안 주제
+- `msa/` — MSA 캡스톤(커머스) 프로젝트를 진행하며 정리한 내용
 
 ## dev
 
-- [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](dev/2026-12-28-product-table-design.md)
-- [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](dev/2026-12-28-user-table-design.md)
-- [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](dev/2026-12-28-business-exception-vs-runtime-exception_1.md)
 - [B-Tree Index — INSERT·SELECT 동작 흐름](dev/2026-12-21-index-insert-select-flow_1.md)
 - [Database Index — 개념과 B-Tree 동작 원리](dev/2026-12-21-index-concept-btree_1.md)
 - [Index가 성능에 미치는 영향 — 장단점과 성능 비교](dev/2026-12-21-index-performance-impact_1.md)
@@ -41,7 +39,6 @@
 
 ## security
 
-- [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](security/2026-12-28-spring-security-jwt-stateless-config_1.md)
 - [세션 로그인 흐름 — 브라우저·서버 왕복과 Spring Security 내부 호출](dev/2026-12-14-spring-security-session-login-flow_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ① — 서버의 encapsulation과 KDF](security/2026-12-10-ml-kem-768-shake256-aes-gcm-server-encryption_1.md)
 - [ML-KEM-768 하이브리드 결과 암호화 ② — SDK의 decapsulation, 태그 검증, zeroize](security/2026-12-10-ml-kem-768-shake256-aes-gcm-sdk-decryption_1.md)
@@ -49,3 +46,10 @@
 - [HMAC 응답 검증은 "재직렬화한 JSON"이 아니라 "원문 바이트"로 해야 한다](security/2026-11-30-hmac-verify-raw-payload-not-reserialize_1.md)
 - [검증기가 복수 키를 받으면 키 교체가 무중단이 된다 — 알고 보니 JWKS가 그 표준](security/2026-11-24-multi-key-verification-rotation_1.md)
 - [RSA 키쌍은 "서버별"이 아니라 "신원별"로 만든다](security/2026-11-23-rsa-keypair-per-identity_1.md)
+
+## msa
+
+- [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](msa/2026-12-28-product-table-design.md)
+- [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](msa/2026-12-28-user-table-design.md)
+- [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](msa/2026-12-28-business-exception-vs-runtime-exception_1.md)
+- [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](msa/2026-12-28-spring-security-jwt-stateless-config_1.md)
