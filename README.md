@@ -51,6 +51,7 @@
 
 ### dev
 
+- [회원가입 API 구현 시 고려한 것들 — 계층 분리, 이중 검증, 비밀번호 해시, 단위 테스트](msa/dev/2026-12-29-signup-api-design-considerations_1.md)
 - [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](msa/dev/2026-12-28-product-table-design.md)
 - [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](msa/dev/2026-12-28-user-table-design.md)
 - [스프링에서 의도된 동작 실패를 에러로 던지는 방법 — BusinessException과 전역 핸들러](msa/dev/2026-12-28-business-exception-vs-runtime-exception_1.md)
