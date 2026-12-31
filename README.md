@@ -26,6 +26,8 @@
 
 ## ops
 
+- [리버스 프록시 vs 프록시 의미 이해하기](ops/2026-12-31-forward-vs-reverse-proxy.md)
+- [SQLite 이해](ops/2026-12-31-sqlite.md)
 - [공통 오류코드 뒤의 원코드 역추적 — Txid 없이 siteId와 배포 이력으로 원인 커밋까지](ops/2026-12-10-trace-generic-error-code-to-root-cause_1.md)
 - [WildFly 도메인 모드에서 외부 설정 주입 — host-slave.xml 직접 편집은 유실된다](ops/2026-11-30-wildfly-domain-external-config-injection_1.md)
 - [네트워크 도달성은 계층으로 끊어 확인한다 — TCP → TLS → HTTP → WAS](ops/2026-11-30-layered-network-reachability-check_1.md)
