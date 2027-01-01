@@ -62,7 +62,20 @@ B: INSERT → 검사는 통과했지만 실제론 중복
 
 시간이 지나면 저절로 변하는 상태는 boolean이 아니라 **기준 시각**으로 저장한다. "풀린다/만료된다"는 사건이 일어나는 게 아니라, 판정(`now < locked_until`)이 더 이상 성립하지 않게 되는 것. 해제 스케줄러가 필요 없고, 해제 로직 누락으로 인한 영구 잠금도 없다. 적용: locked_until, expires_at, 쿠폰·세일 기간.
 
-## 7. 자바 문법 조각들
+## 7. JPA Auditing — @CreatedDate는 누가, 언제 채우나
+
+`Column 'created_at' cannot be null` 에러로 배운 것. `@CreatedDate`는 값을 채우는 코드가 아니라 **마커(표시)**일 뿐이고, 실제 동작은 세 부품의 합작이다:
+
+1. `@EnableJpaAuditing` — 감사 기능의 전원 스위치 (설정 클래스에 한 번)
+2. `@EntityListeners(AuditingEntityListener.class)` — "이 엔티티가 저장되기 직전에 리스너를 호출해라"는 **엔티티별 연결**
+3. `@CreatedDate` — 호출된 리스너가 어느 필드에 채울지 찾는 마커
+
+흐름: `save()` → 커밋 시점 INSERT 직전의 JPA 콜백(@PrePersist)으로 리스너 호출 → 마커 붙은 필드에 현재 시각 주입 → INSERT. **2번이 빠지면 아무도 호출되지 않아** 필드가 null인 채 내려가고, DB의 NOT NULL이 거부한다.
+
+- BaseEntity를 상속하는 엔티티(User 등)는 2번을 상속으로 물려받아 동작한다. BaseEntity를 상속하지 않는 엔티티(RefreshToken — 테이블에 updated_at이 없어 상속하면 `ddl-auto: validate`가 기동을 거부)는 **직접** 리스너를 붙여야 한다.
+- 값이 채워지는 시점은 "객체 생성(new/builder)"이 아니라 **영속화 직전**이다. 그래서 save() 전 객체의 createdAt이 null인 건 정상이고, Mockito 단위 테스트에서 captor로 잡은 객체도 null이다 — 리스너는 진짜 JPA 저장 경로에서만 돈다.
+
+## 8. 자바 문법 조각들
 
 - **Optional과 orElseThrow**: Spring Data는 메서드 이름으로 쿼리를 만들고 리턴 타입은 선언한 대로 감싼다. `User`로 선언하면 null(체크 누락 시 한참 뒤 NPE), `Optional<User>`면 "없을 수 있음"이 타입에 박혀 empty 처리를 강제한다. 인자 없는 `orElseThrow()`는 NoSuchElementException(→500), 람다를 주면 우리 에러 체계(BusinessException→401)로 변환.
 - **메서드 참조 `::`**: 람다가 "받은 인자로 메서드 하나를 호출만" 할 때의 축약. `RefreshToken::revoke` ≡ `t -> t.revoke()` (인자가 수신자가 되는 클래스::인스턴스메서드형). 인자를 가공하는 순간 람다로 돌아가야 한다. 4가지 모양: 클래스::인스턴스, 클래스::정적, 객체::인스턴스, 클래스::new.
