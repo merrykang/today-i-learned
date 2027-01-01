@@ -53,6 +53,7 @@
 
 ### dev
 
+- [로그인 API 구현에서 파생된 개념 정리 (Deep Dive)](msa/dev/2027-01-01-login-api-deep-dive-concepts_1.md)
 - [회원가입 API 구현 시 고려 사항 — 계층별 책임 분리, 필드 검증, 비밀번호 인코딩, 단위 테스트, 응답 컨벤션](msa/dev/2026-12-29-user-register-api.md)
 - [Product 테이블 설계 — product·sku 분리, append-only 이력, 목록 조회 복합 인덱스](msa/dev/2026-12-28-product-table-design.md)
 - [User 테이블 설계 — 탈퇴 처리, 로그인 잠금, refresh token 관리](msa/dev/2026-12-28-user-table-design.md)
@@ -60,4 +61,5 @@
 
 ### security
 
+- [로그인 API 기술적 결정 사항 — JWT + Refresh Token 설계](msa/security/2027-01-01-login-api-technical-decisions_1.md)
 - [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](msa/security/2026-12-28-spring-security-jwt-stateless-config_1.md)
