@@ -61,5 +61,5 @@
 
 ### security
 
-- [로그인 API 기술적 결정 사항 — JWT + Refresh Token 설계](msa/security/2027-01-01-login-api-technical-decisions_1.md)
+- [로그인 API 기술적 결정 사항](msa/security/260101-login-api.md)
 - [SecurityConfig 항목별 설명 — JWT Stateless 설정과 세션 방식 비교](msa/security/2026-12-28-spring-security-jwt-stateless-config_1.md)
